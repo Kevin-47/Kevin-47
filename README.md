@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=95&color=00FF9C&text=Kevin%20George&fontSize=52&fontAlignY=52&animation=scaleIn" alt="Kevin George" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=42&duration=1200&pause=1000&color=00FF9C&center=true&vCenter=true&repeat=false&width=600&height=80&lines=KEVIN+GEORGE" alt="Kevin George" />
 </p>
 
 <p align="center">
