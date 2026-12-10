@@ -3,21 +3,18 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=90&color=00FF9C&text=Kevin%20George&fontSize=48&fontAlignY=55&animation=fadeIn" alt="Kevin George" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=95&color=00FF9C&text=Kevin%20George&fontSize=52&fontAlignY=52&animation=scaleIn" alt="Kevin George" />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/kevin-george47">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF9C" alt="LinkedIn" />
   </a>
-  <a href="https://medium.com/@kevingeorge2409">
-    <img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00FF9C" alt="Medium" />
-  </a>
-  <a href="https://x.com/KevinGeorg10127">
-    <img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=00FF9C" alt="X" />
-  </a>
   <a href="https://instagram.com/kevin_george47">
     <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00FF9C" alt="Instagram" />
+  </a>
+  <a href="https://kevingeorgeportfolio-pi.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Portfolio" />
   </a>
 </p>
 
@@ -74,9 +71,8 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=58A6FF)
 
 #### Applied AI, RAG & ML Systems
+![RAG](https://img.shields.io/badge/RAG-0D1117?style=for-the-badge&logo=opensearch&logoColor=00FF9C)
 ![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=00FF9C)
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-0D1117?style=for-the-badge&logo=openai&logoColor=00FF9C)
-![Google Gemini](https://img.shields.io/badge/Gemini%20API-0D1117?style=for-the-badge&logo=googlegemini&logoColor=00FF9C)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=00FF9C)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=00FF9C)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=00FF9C)
@@ -110,7 +106,7 @@
 ### [Windows Companion](https://github.com/Kevin-47/windows-companion) & [Android Companion](https://github.com/Kevin-47/android-companion)
 > Modular, local-first desktop productivity suite in **C++17 & Qt 6** bridged with a **Kotlin / Jetpack Compose** Android app over mDNS and TLS.
 
-- **Desktop Power Suite:** Spotlight-style Quick Launcher (`Ctrl+Space`), live-recorded and Gemini AI-generated macros, window snap zones, Always-on-Top/opacity controls, text expander, and native Windows OCR + color picker.
+- **Desktop Power Suite:** Spotlight-style Quick Launcher (`Ctrl+Space`), live-recorded and AI-generated macros, window snap zones, Always-on-Top/opacity controls, text expander, and native Windows OCR + color picker.
 - **Cross-Device LAN Bridge:** Authenticated WebSockets (`wss://` TOFU pinning) and 6-digit QR pairing for bidirectional clipboard sync (SQLite history), chunked file transfers, notification mirroring, and PC media/power remote.
 
 `C++17` · `Qt 6` · `Win32` · `Kotlin` · `Jetpack Compose` · `WebSockets` · `SQLite`
@@ -141,7 +137,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **Multi-Tenant RAG-as-a-Service Platform** | Scalable SaaS backend isolating tenant knowledge bases via schema-per-tenant PostgreSQL + `pgvector`, async document ingestion/chunking, RBAC, and grounded LLM chat. | `Python` · `FastAPI` · `asyncpg` · `pgvector` · `LangChain` · `OpenAI` · `Gemini` · `AWS` |
+| **Multi-Tenant RAG-as-a-Service Platform** | Scalable SaaS backend isolating tenant knowledge bases via schema-per-tenant PostgreSQL + `pgvector`, async document ingestion/chunking, RBAC, and grounded LLM chat. | `Python` · `FastAPI` · `asyncpg` · `pgvector` · `RAG` · `LangChain` · `AWS` |
 | **Raven** | Interactive coding game currently in active development. | `In Progress` |
 
 <p align="center">
