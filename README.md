@@ -10,6 +10,9 @@
   <a href="https://linkedin.com/in/kevin-george47">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF9C" alt="LinkedIn" />
   </a>
+  <a href="https://medium.com/@kevingeorge2409">
+    <img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=00FF9C" alt="Medium" />
+  </a>
   <a href="https://instagram.com/kevin_george47">
     <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00FF9C" alt="Instagram" />
   </a>
