@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-banner.jpg" alt="Developer Workspace" width="100%" />
+  <img src="./assets/heading1.gif" alt="Developer Workspace" width="100%" />
 </p>
 
 <p align="center">
